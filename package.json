@@ -1,0 +1,16 @@
+{
+  "name": "ai-chatbot",
+  "private": true,
+  "workspaces": [
+    "AI_ChatBot_Frontend",
+    "AI_ChatBot_Backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run frontend\" \"npm run backend\"",
+    "frontend": "npm run dev --workspace=AI_ChatBot_Frontend",
+    "backend": "npm run dev --workspace=AI_ChatBot_Backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
